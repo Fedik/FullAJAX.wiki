@@ -1,3 +1,3 @@
 Welcome to the FullAJAX wiki!
 
-[test](Test)
+[test](wiki/Test)
