@@ -37,7 +37,7 @@ Also, you can prevent wrapping by adding for anchor the attribute: ax:wrap=‚Äù0‚
 ```html
 <a href="mulink.html" title="My Link" ax:wrap="0">My Link</a>
 ```
-Similar for prevent form wrapping:
+Similar for prevent wrapping for a form:
 ```html
 <form ax:nowrap="1" id="myform">
 ```
