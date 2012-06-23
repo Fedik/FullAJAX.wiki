@@ -16,3 +16,18 @@ Add image in the page template:
   display: none; 
 }
 ```
+
+For more advanced animation effect you can use any favorite JavaScript library (MooTools, jQuery etc.). 
+Use for this FLAX.Effect:
+```javascript
+FLAX.Effect.add({id: 'Request-ID',
+  start:function(id, request){
+    //here code for animation after click before request
+    request(); // do request, execute this when animation ends
+  },
+  end:function(){
+    // here code for animation after request
+  }
+});
+```
+_Request-ID_ should be equal ID that used in FLAX.Filter
