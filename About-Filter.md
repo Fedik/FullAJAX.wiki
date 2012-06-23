@@ -1,6 +1,6 @@
 #About Filter
 
-FLAX.Filter - it central thing in FullAJAX library that make AJAX-ed all links that matched some filters :)
+FLAX.Filter - it central thing in FullAJAX library that make AJAX-ed (wrap) all links that matched some filters :)
 Can be couple Filters in one time
 
 ###Methods
@@ -17,4 +17,16 @@ FLAX.Filter.add({url:'/', id:'forFullAjax'});
 All internal links that matched to ‘/short-news’ will be processed with FullAJAX, and request result will placed in block with id="left-block", params:'request=news' - can be used for identify request on server side.
 ```javascript
 FLAX.Filter.add({url:'/short-news', id:'left-block',  params:'request=news'});
+```
+Ignore (no wrap) some links, by path:
+```javascript
+FLAX.Filter.add({url:'/administrator.html', type:'nowrap'});
+```
+by query:
+```javascript
+FLAX.Filter.add({query:'format=pdf', type:'nowrap'});
+```
+By path and query in one time:
+```javascript
+FLAX.Filter.add({url:['/administrator', '/news-links'], query:['format=pdf','task=edit'],  type:'nowrap'});
 ```
