@@ -42,7 +42,7 @@ Using events:
 ```javascript
 FLAX.Filter.on('beforewrap', function(options) { 
   if (options.el.id == 'myform') {
-    return false;
+    return false;//prevent wrapping
   } 
 });
 ```
