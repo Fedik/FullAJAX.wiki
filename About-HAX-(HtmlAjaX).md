@@ -1,6 +1,6 @@
 # About HAX (HtmlAjaX)
 
-HAX – one of a function of FullAJAX, used for request and automatic processing a HTML (HtmlAjaX) — this is AHAH support (Asynchronous HTML and HTTP).
+hax – one of a function of FullAJAX, used for request and automatic processing a HTML (HtmlAjaX) — this is AHAH support (Asynchronous HTML and HTTP).
 
 ##List of HAX options:
 * **url/src** – requested URL.
@@ -33,4 +33,13 @@ HAX – one of a function of FullAJAX, used for request and automatic processing
 * **etag** – Etag use to identify the novelty in the local data repository. Valid only when SRAX.Storage connected. true or false (default true).
 
 ###Example using
-In the element id = my-div will loaded page index.html with using AJAX history.
+In the element _id="my-div"_ will loaded page _index.html_ with using AJAX history:
+```javascript
+hax({url:'index.html', id:'my-div'})
+```
+In the element _id="my-div"_ will loaded page _index.html_ without using AJAX history. After it will appears message _"Hey!"_:
+```javascript
+hax({url:'index.html', id:'my-div', nohistory:1, onload:function(){
+	alert('Hey!')
+}})
+```
