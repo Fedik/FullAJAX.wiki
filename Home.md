@@ -1,7 +1,7 @@
 Welcome to the FullAJAX wiki!
 
-[About FullAJAX](wiki/What-is-FullAjax)
-
-[HAX](wiki/About-HAX---HtmlAjaX)
-
-[DAX](wiki/About-DAX----DataAjaX)
+####List of content:
+* [About FullAJAX](wiki/What-is-FullAjax)
+* [HAX](wiki/About-HAX---HtmlAjaX)
+* [DAX](wiki/About-DAX----DataAjaX)
+* [Basics usage](wiki/wiki/Basics-usage)
