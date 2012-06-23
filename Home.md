@@ -1,3 +1,3 @@
 Welcome to the FullAJAX wiki!
 
-[Test](wiki/Test)
+[About FullAJAX](wiki/What-is-FullAjax)
