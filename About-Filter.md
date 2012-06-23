@@ -8,3 +8,13 @@ Can be couple Filters in one time
 * Filter.remove(options) - remove/rewrite some options
 * Filter.clear(id) - clear filter with given ID
 * Filter.clearAll() - clear all filters that defined before
+
+###Example using
+All internal links that matched to ‘/’ will be processed with FullAJAX, and request result will placed in block with id="forFullAjax".
+```javascript
+FLAX.Filter.add({url:'/', id:'forFullAjax'});
+```
+All internal links that matched to ‘/short-news’ will be processed with FullAJAX, and request result will placed in block with id="left-block", params:'request=news' - can be used for identify request on server side.
+```javascript
+FLAX.Filter.add({url:'/short-news', id:'left-block',  params:'request=news'});
+```
