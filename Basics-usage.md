@@ -32,7 +32,7 @@ Second row converts “: ax: forFullAjax:” in “:” in address line - build 
 The third line need for normal work of the AJAX links, when someone will try open AJAX link on other tab/browser.
 
 
-On the server-side need identify  whether it AJAX request or whether it normal request. For this FullAJAX sets additional header __HTTP_AJAX_ENGINE__ with a value __Fullajax__.
+On the server-side need identify  whether it AJAX request or whether it normal request. For this FullAJAX sets additional header _HTTP_AJAX_ENGINE_ with a value _Fullajax_.
 Example determination a request type on the server side (PHP): 
 ```php
 <?php
@@ -43,3 +43,5 @@ else{
   //This normal request so need send  the full site.
 }
 ```
+
+That's all, after simple manipulation, we got a website with Ajax technology ;)
