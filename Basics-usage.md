@@ -44,7 +44,7 @@ On the server-side need identify  whether it AJAX request or whether it normal r
 Example determination a request type on the server side (PHP): 
 ```php
 <?php
-if(isset($_SERVER['HTTP_AJAX_ENGINE']) and $_SERVER['HTTP_AJAX_ENGINE'] == 'Fullajax'){
+if(isset($_SERVER['HTTP_AJAX_ENGINE']) && $_SERVER['HTTP_AJAX_ENGINE'] == 'Fullajax'){
   //This Ajax request so need send only part of the site.
 }
 else{
