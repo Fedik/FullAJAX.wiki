@@ -4,10 +4,10 @@ FLAX.Filter - it central thing in FullAJAX library that make AJAX-ed (wrap) all 
 Can be couple Filters in one time
 
 ###Methods
-* Filter.add(options) - add filter rule, have the same options that _HAX_ so _options_ look at _About HAX HtmlAjaX_
-* Filter.remove(options) - remove/rewrite some options
-* Filter.clear(id) - clear filter with given ID
-* Filter.clearAll() - clear all filters that defined before
+* `add(options)` - add filter rule, have the same options that _HAX_ so _options_ look at _About HAX HtmlAjaX_
+* `remove(options)` - remove/rewrite some options
+* `clear(id)` - clear filter with given ID
+* `clearAll()` - clear all filters that defined before
 
 ###Events
 * `beforewrap` - fires before each link/form warping
