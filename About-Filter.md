@@ -9,6 +9,9 @@ Can be couple Filters in one time
 * Filter.clear(id) - clear filter with given ID
 * Filter.clearAll() - clear all filters that defined before
 
+###Events
+* `beforewrap` - fires before each link/form warping
+
 ###Example using
 All internal links that matched to ‘/’ will be processed with FullAJAX, and request result will placed in block with id="forFullAjax".
 ```javascript
