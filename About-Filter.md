@@ -1,6 +1,6 @@
 #About Filter
 
-FLAX.Filter - it central thing in FullAJAX library that make AJAX-ed (wrap) all links that matched some filters :)
+FLAX.Filter - it central thing in FullAJAX library that make AJAX-ed (wrap) all links/forms that matched some filters :)
 Can be couple Filters in one time
 
 ###Methods
@@ -29,4 +29,20 @@ FLAX.Filter.add({query:'format=pdf', type:'nowrap'});
 By path and query in one time:
 ```javascript
 FLAX.Filter.add({url:['/administrator', '/news-links'], query:['format=pdf','task=edit'],  type:'nowrap'});
+```
+Also, you can prevent wrapping by adding for anchor the attribute: ax:wrap=”0″
+```html
+<a href="mulink.html" title="My Link" ax:wrap="0">My Link</a>
+```
+Similar for prevent form wrapping:
+```html
+<form ax:nowrap="1" id="myform">
+```
+Using events:
+```javascript
+FLAX.Filter.on('beforewrap', function(options) { 
+  if (options.el.id == 'myform') {
+    return false;
+  } 
+});
 ```
