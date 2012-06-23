@@ -29,4 +29,16 @@ Additional options can be found in "About HAX HtmlAjaX" article.
 
 Second row converts “: ax: forFullAjax:” in “:” in address line - build AJAX link. 
 
-The third line need for normal work of the AJAX links, when someone will try open AJAX link on other tab/browse
+The third line need for normal work of the AJAX links, when someone will try open AJAX link on other tab/browser.
+
+
+On the server-side need identify  whether it AJAX request or whether it normal request. For this FullAJAX sets additional header __HTTP_AJAX_ENGINE__ with a value __Fullajax__.
+Example determination a request type on the server side (PHP): 
+```PHP
+if(isset($_SERVER['HTTP_AJAX_ENGINE']) and $_SERVER['HTTP_AJAX_ENGINE'] == 'Fullajax'){
+  //This Ajax request so need send only part of the site.
+}
+else{
+  //This normal request so need send  the full site.
+}
+```
