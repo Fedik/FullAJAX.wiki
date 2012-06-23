@@ -37,7 +37,12 @@ FLAX.Html.onall('load', function(options){
   //here some code for notify other scripts 
 });
 ```
-
+Or by request ID
+```javascript
+FLAX.Html.on('forFullAjax', 'load', function(options){
+  //here some code for notify other scripts 
+});
+```
 
 
 On the server-side need identify  whether it AJAX request or whether it normal request. For this FullAJAX sets additional header _HTTP_AJAX_ENGINE_ with a value _Fullajax_.
