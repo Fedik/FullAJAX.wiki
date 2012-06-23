@@ -10,7 +10,7 @@ Can be couple Filters in one time
 * `clearAll()` - clear all filters that defined before
 
 ###Events
-* `beforewrap` - fires before each link/form warping
+* `beforewrap` - fires before each link/form wrapping
 
 ###Example using
 All internal links that matched to ‘/’ will be processed with FullAJAX, and request result will placed in block with id="forFullAjax".
