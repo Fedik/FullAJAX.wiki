@@ -2,7 +2,7 @@
 
 **hax** – one of a function of FullAJAX, used for request and automatic processing a HTML (HtmlAjaX) — this is AHAH support (Asynchronous HTML and HTTP).
 
-##List of HAX options:
+###List of HAX options:
 * **url/src** – requested URL.
 * **id** – parent id.
 * **method** – request method. post or get (default get).
