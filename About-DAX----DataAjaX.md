@@ -20,3 +20,13 @@
 * **loader** – id load indicator.
 * **storage** – using local storage. Valid only when SRAX.Storage connected. true or false (default true).
 * **etag** – Etag use to identify the novelty in the local data repository. Valid only when SRAX.Storage connected. true or false (default true).
+
+###Example using
+Data from all field (input, textarea, select, so on) of the form with _id="myform"_ will be automatically collected and sent to _myurl_ use _post_ method.
+```javascript
+dax({url:'myurl', id:'save-data', form:'myform', method:'post', cb:function(resp, cbo){
+	alert(resp.text || resp.xml)
+}})
+```
+id – it the internal thread id, designed to separate streams of several trips to the server. At the same time, there can be multiple requests with the same id, the following query overrides the previous. Also use id allows to reuse already created in memory objects.
+
