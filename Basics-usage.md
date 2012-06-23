@@ -31,6 +31,14 @@ Second row converts “: ax: forFullAjax:” in “:” in address line - build 
 
 The third line need for normal work of the AJAX links, when someone will try open AJAX link on other tab/browser.
 
+Also if you use some other script on site (gallery, light-box etc.) you may want let them know that page updated. Reason for this that almost scripts uses _doomready_ event that fires only once, when page loaded and not fires when page updated via AJAX. For this can use _load_ (fires after block update) / _unload_ (fires before block update)  event of FLAX.Html:
+```javascript
+FLAX.Html.onall('load', function(options){
+  //here some code for notify other scripts 
+});
+```
+
+
 
 On the server-side need identify  whether it AJAX request or whether it normal request. For this FullAJAX sets additional header _HTTP_AJAX_ENGINE_ with a value _Fullajax_.
 Example determination a request type on the server side (PHP): 
@@ -44,4 +52,4 @@ else{
 }
 ```
 
-That's all, after simple manipulation, we got a website with Ajax technology ;)
+That's all, after simple manipulation, we got a website with AJAX technology ;)
