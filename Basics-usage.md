@@ -25,7 +25,7 @@ FLAX.linkEqual[':ax:forFullAjax:'] = ':';
 FLAX.directLink();
 ```
 The first line it a filter definition, and indicates that all internal links that which starts at a ‘/’ will be converted into AJAX-links. Parameter “id” – a block identifier, where will be updated content.
-Additional options can be found in "About HAX HtmlAjaX" article.
+Additional options can be found in [[About HAX HtmlAjaX | HAX---HtmlAjaX]] article.
 
 Second row converts “: ax: forFullAjax:” in “:” in address line - build AJAX link. 
 
