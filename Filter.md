@@ -4,7 +4,7 @@ FLAX.Filter - it central thing in FullAJAX library that make AJAX-ed (wrap) all 
 Can be couple Filters in one time
 
 ###Methods
-* `add(options)` - add filter rule, have the same options that _HAX_ so _options_ look at _About HAX HtmlAjaX_
+* `add(options)` - add filter rule, have the same options that _HAX_ so _options_ look at [[About HAX HtmlAjaX | HAX---HtmlAjaX]]
 * `remove(options)` - remove/rewrite some options
 * `clear(id)` - clear filter with given ID
 * `clearAll()` - clear all filters that defined before
