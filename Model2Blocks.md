@@ -15,19 +15,19 @@ FLAX.Model2Blocks['Request-ID'] = {
 Answer should looks like next:
 ```html
 <!-- :ax:markup-main:begin: //-->
-HTML code of the menu
+HTML code of the main block
 <!-- :ax:markup-main:end: //-->
  
 Everything between these blocks will be ignored.
  
 <!-- :ax:some-markup-one:begin: //-->
-HTML code of the content
+HTML code for the some block one
 <!-- :ax:some-markup-one:end: //-->
 
 Everything between these blocks will be ignored.
  
 <!-- :ax:some-markup-two:begin: //-->
-HTML code of the baner image
+HTML code for the some block two
 <!-- :ax:some-markup-two:end: //-->
 
 Everything between these blocks will be ignored.
@@ -37,3 +37,5 @@ Everything between these blocks will be ignored.
  _Request-ID_ should be equal ID that used in FLAX.Filter, it a main block ID.
 
 _Recommended use the same name for ID and for markup._
+
+###How it works.
