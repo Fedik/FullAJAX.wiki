@@ -38,5 +38,32 @@ Everything between these blocks will be ignored.
 
 _Recommended use the same name for ID and for markup._
 
-###How it works.
+###How it works
 After got answer from server FullAJAX will check whether Model2Blocks defined, if _YES_ then will try find the all blocks that defined and put each in the block that have ID equal to ID in Model2Blocks configuration.
+
+###Example using
+With the one main content:
+```javascript
+// Initialize filter
+FLAX.Filter.add({url:'/', id:'content'});
+// Model2Blocks
+FLAX.Model2Blocks['content'] = {
+ 'content':'content',
+ 'menu':'menu',
+ 'left-block':'left-block'
+}
+```
+Answer should looks like next
+```html
+<!-- :ax:content:begin: //-->
+HTML code of the content
+<!-- :ax:content:end: //-->
+ 
+<!-- :ax:menu:begin: //-->
+HTML code of the menu
+<!-- :ax:menu:end: //-->
+ 
+<!-- :ax:left-block:begin: //-->
+HTML code of the left block
+<!-- :ax:left-block:end: //-->
+```
