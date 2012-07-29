@@ -67,7 +67,7 @@ HTML code of the menu
 HTML code of the left block
 <!-- :ax:left-block:end: //-->
 ```
-With the one main content request:
+With the several main content request:
 ```javascript
 // Initialize filter
 FLAX.Filter.add({url:'/news', id:'news-container', params:'request=news'});
