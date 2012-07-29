@@ -42,7 +42,7 @@ _Recommended use the same name for ID and for markup._
 After got answer from server FullAJAX will check whether Model2Blocks defined, if _YES_ then will try find the all blocks that defined and put each in the block that have ID equal to ID in Model2Blocks configuration.
 
 ###Example using
-With the one main content:
+With the one main content request:
 ```javascript
 // Initialize filter
 FLAX.Filter.add({url:'/', id:'content'});
@@ -67,3 +67,21 @@ HTML code of the menu
 HTML code of the left block
 <!-- :ax:left-block:end: //-->
 ```
+With the one main content request:
+```javascript
+// Initialize filter
+FLAX.Filter.add({url:'/news', id:'news-container', params:'request=news'});
+FLAX.Filter.add({url:'/photo', id:'photo-container', params:'request=photo'});
+// Model2Blocks
+FLAX.Model2Blocks['news-container'] = {
+ 'news-container':'news-container',
+ 'menu':'menu',
+ 'some-block-one':'some-block-one'
+}
+FLAX.Model2Blocks['photo-container'] = {
+ 'photo-container':'photo-container',
+ 'menu':'menu',
+ 'some-block-second':'some-block-second'
+}
+```
+Answer similar to as above but depend from request. So when user click on link /news?id=1 will be loaded news in the news container and will updated the all blocks that defined for this request ID. And the same for /photo links.
