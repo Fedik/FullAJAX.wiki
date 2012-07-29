@@ -3,8 +3,8 @@
 FLAX.Model2Blocks - update a several blocks at once. Allows to update the couple blocks at one request.
 
 Simple Object that contain the info about what block need to update as follows:
-Configuration:
 ```javascript
+// Configuration
 FLAX.Model2Blocks['Request-ID'] = {
  'markup-main':'Request-ID', // For update the main block
  'some-markup-one':'block-id-one', // For update the block with id="block-id-one"
@@ -12,6 +12,28 @@ FLAX.Model2Blocks['Request-ID'] = {
  // So one...
 };
 ```
+Answer should looks like next:
+```html
+<!-- :ax:markup-main:begin: //-->
+HTML code of the menu
+<!-- :ax:markup-main:end: //-->
+ 
+Everything between these blocks will be ignored.
+ 
+<!-- :ax:some-markup-one:begin: //-->
+HTML code of the content
+<!-- :ax:some-markup-one:end: //-->
+
+Everything between these blocks will be ignored.
+ 
+<!-- :ax:some-markup-two:begin: //-->
+HTML code of the baner image
+<!-- :ax:some-markup-two:end: //-->
+
+Everything between these blocks will be ignored.
+```
 `'some-markup-one'` and `'some-markup-two'` - name of the blocks in the answer markup.
 `'block-id-one'` and `'block-id-two'` - the ids of the blocks in the client side code.
-_Request-ID_ should be equal ID that used in FLAX.Filter, it a main block ID.
+ _Request-ID_ should be equal ID that used in FLAX.Filter, it a main block ID.
+
+_Recommended use the same name for ID and for markup._
