@@ -31,7 +31,8 @@ Second row converts “: ax: forFullAjax:” in “!” in address line - build 
 
 The third line need for normal work of the AJAX links, when someone will try open AJAX link on other tab/browser.
 
-Also if you use some other script on site (gallery, light-box etc.) you may want let them know that page updated. Reason for this that almost scripts uses _doomready_ event that fires only once, when page loaded and not fires when page updated via AJAX. For this can use _load_ (fires after block update) / _unload_ (fires before block update)  event of FLAX.Html:
+Also if you use some other script on site (gallery, light-box etc.) you may want let them know that page updated. 
+Reason for this that almost scripts uses _doomready_ event that fires only once, when page loaded and not fires when page updated via AJAX, so the scripts simple not know that the page is ready. For this can use _load_ (fires after block update) / _unload_ (fires before block update)  event of FLAX.Html and initialize this script independently:
 ```javascript
 FLAX.Html.onall('load', function(options){
   //here some code for notify other scripts 
