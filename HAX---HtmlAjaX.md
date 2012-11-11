@@ -19,7 +19,7 @@
 * **startpage** – sign of the first page of history.true or false (default false).
 * **async** – use of asynchronous request. true or false (default true).
 * **historycache** – usage cache of the history. true or false (default USE_HISTORY_CACHE). 
-* **seal** – sign of the isolation. Used to resolve conflicts css styles. true or false (default true).
+* **seal** – sign of the isolation. Used to resolve conflicts css styles. true or false (default false).
 * **user** – username, when a connection requires a username
 * **pswd** – password, when a connection requires a password
 * **headers** – array of HTTP headers of the objects {key: value} to be passed to the server. Example: headers:[{Etag: '123'}, {'Accept-Encoding': 'gzip,deflate'}]
