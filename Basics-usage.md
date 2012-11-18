@@ -22,6 +22,7 @@ Example configuration:
 ```javascript
 FLAX.Filter.add({url:'/', id:'forFullAjax'});
 FLAX.linkEqual[':ax:forFullAjax:'] = '!';
+FLAX.linkEqual['[~q~]'] = '?';
 FLAX.directLink();
 ```
 The first line it a filter definition, and indicates that all internal links that which starts at a ‘/’ will be converted into AJAX-links. Parameter “id” – a block identifier, where will be updated content.
