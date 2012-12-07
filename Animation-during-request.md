@@ -18,7 +18,7 @@ Add image in the page template:
 ```
 
 For more advanced animation effect you can use any favorite JavaScript library (MooTools, jQuery etc.). 
-Use for this FLAX.Effect:
+Use FLAX.Effect for call animation:
 ```javascript
 FLAX.Effect.add({id: 'Request-ID',
   start:function(id, request){
