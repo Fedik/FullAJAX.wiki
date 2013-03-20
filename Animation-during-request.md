@@ -30,4 +30,4 @@ FLAX.Effect.add({id: 'Request-ID',
   }
 });
 ```
-_Request-ID_ should be equal ID that used in FLAX.Filter
+_Request-ID_ should be equal ID that used in FLAX.Filter or in hax() method
