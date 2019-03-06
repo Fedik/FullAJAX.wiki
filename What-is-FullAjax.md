@@ -6,7 +6,7 @@ Allows to use AJAX technology to its fullest, and to quickly and easily implemen
 
 One of the main features FullAJAX – programming as usual and after connecting the library FullAJAX get AJAX. This is achieved through special filtering mechanisms that transform normal URL to AJAX.
 
-###Basic features:
+### Basic features:
 * Dynamic data transfer and content loading.
 * Correct work in all popular web browsers (Internet Explorer, Firefox, Opera, Safari, Wyzo)
 * Quick and easy connection to the site or the web application.
