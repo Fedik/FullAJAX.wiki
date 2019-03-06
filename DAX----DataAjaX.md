@@ -1,7 +1,7 @@
-#About DAX (DataAjaX)
+# About DAX (DataAjaX)
 **dax** – one of a function of FullAjax, used for request a text data, xml, json, and similar (DataAjaX).
 
-###List of DAX options:
+### List of DAX options:
 * **url/src** – requested URL.
 * **id** – internal thread id.
 * **method** – request method. post or get (default get).
