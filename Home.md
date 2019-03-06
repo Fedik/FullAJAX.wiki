@@ -1,6 +1,6 @@
-Welcome to the FullAJAX wiki!
+# Welcome to the FullAJAX wiki!
 
-####List of content:
+#### List of content:
 * [[About FullAJAX | What-is-FullAjax]]
 * [[Basics usage | Basics-usage]]
 * [[Animation during request | Animation-during-request]]
