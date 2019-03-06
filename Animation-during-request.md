@@ -1,4 +1,4 @@
-#Animation during request
+# Animation during request
 
 When performing AJAX request is useful somehow inform the user about it. For it you can show the image with animation. For this in the FullAJAX library is available option _loader_. Example:
 ```javascript
