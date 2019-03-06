@@ -1,18 +1,18 @@
-#About Filter
+# About Filter
 
 FLAX.Filter - it central thing in FullAJAX library that make AJAX-ed (wrap) all links/forms that matched some filters :)
 Can be couple Filters in one time
 
-###Methods
+### Methods
 * `add(options)` - add filter rule, have the same options that _HAX_ so _options_ look at [[About HAX HtmlAjaX | HAX---HtmlAjaX]] + option `parent` that allow to filter by parent block of the link
 * `remove(options)` - remove/rewrite some options
 * `clear(id)` - clear filter with given ID
 * `clearAll()` - clear all filters that defined before
 
-###Events
+### Events
 * `beforewrap` - fires before each link/form wrapping
 
-###Example using
+### Examples 
 All internal links that matched to ‘/’ will be processed with FullAJAX, and request result will placed in block with id="forFullAjax":
 ```javascript
 FLAX.Filter.add({url:'/', id:'forFullAjax'});
@@ -62,7 +62,7 @@ Similar for prevent wrapping for a form:
 ```html
 <form ax:nowrap="1" id="myform">
 ```
-**Using events:**
+**Use events:**
 ```javascript
 FLAX.Filter.on('beforewrap', function(options) { 
   if (options.el.id == 'myform') {
