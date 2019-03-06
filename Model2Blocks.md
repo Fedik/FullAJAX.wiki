@@ -38,10 +38,10 @@ Everything between these blocks will be ignored.
 
 _Recommended use the same name for ID and for markup._
 
-###How it works
+### How it works
 After got answer from server FullAJAX will check whether Model2Blocks defined, if _YES_ then will try find the all blocks that defined and put each in the block that have ID equal to ID in Model2Blocks configuration.
 
-###Example using
+### Example using
 With the one main content request:
 ```javascript
 // Initialize filter
