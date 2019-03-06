@@ -2,7 +2,7 @@
 
 **hax** – one of a function of FullAJAX, used for request and automatic processing a HTML (HtmlAjaX) — this is AHAH support (Asynchronous HTML and HTTP).
 
-###List of HAX options:
+### List of HAX options:
 * **url/src** – requested URL.
 * **id** – parent id.
 * **method** – request method. post or get (default get).
@@ -32,7 +32,7 @@
 * **storage** – using local storage. Valid only when SRAX.Storage connected. true or false (default true).
 * **etag** – Etag use to identify the novelty in the local data repository. Valid only when SRAX.Storage connected. true or false (default true).
 
-###Example using
+### Example 
 In the element _id="my-div"_ will loaded page _index.html_ with using AJAX history:
 ```javascript
 hax({url:'index.html', id:'my-div'})
